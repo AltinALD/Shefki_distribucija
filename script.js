@@ -6,8 +6,14 @@ const PRODUCTS = [
   { name: "Gorska e gazuar xham 0.25L", category: "uje", image: "assets/products/05.jpg" },
   { name: "Gorska ujë gazuar 330ml", category: "uje", image: "assets/products/37.jpg" },
   { name: "FruttaVit Pjeshk Ice Tea 0.33L", category: "pije", image: "assets/products/09.jpg" },
-  { name: "COCOX Çokolladë", category: "furnizime", image: "assets/products/11.jpg" },
-  { name: "Jadran Politank", category: "furnizime", image: "assets/products/12.jpg" },
+  { name: "COCOX Çokolladë", category: "embelsira", image: "assets/products/11.jpg" },
+  { name: "Jadran Politank", category: "embelsira", image: "assets/products/12.jpg" },
+  { name: "Twingo", category: "embelsira", image: "assets/products/41.jpg" },
+  { name: "Swisslion Choco Biscuit", category: "embelsira", image: "assets/products/42.jpg" },
+  { name: "Eti Pop Kek me çokollatë", category: "embelsira", image: "assets/products/43.jpg" },
+  { name: "Eti Tutku 60g", category: "embelsira", image: "assets/products/44.jpg" },
+  { name: "Linea Napolitanke", category: "embelsira", image: "assets/products/45.jpg" },
+  { name: "Euro Vafel Choco 4", category: "embelsira", image: "assets/products/46.jpg" },
   { name: "Gotë letre", category: "furnizime", image: "assets/products/13.jpg" },
   { name: "Lugë kafe", category: "furnizime", image: "assets/products/14.jpg" },
   { name: "Pirun plastik për patate", category: "furnizime", image: "assets/products/39.jpg" },
@@ -40,6 +46,7 @@ const PRODUCTS = [
 const CATEGORY_LABELS = {
   uje: "Ujë",
   pije: "Pije",
+  embelsira: "Ëmbëlsira",
   furnizime: "Furnizime",
 };
 
